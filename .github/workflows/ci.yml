@@ -1,0 +1,31 @@
+name: Check macOS app and listing
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: scripts/ci.sh
+      - run: scripts/build-direct.sh 1.2.0
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
+        with:
+          ruby-version: '3.3.12'
+          bundler-cache: true
+      - run: bundle exec ruby scripts/validate_listing.rb
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: listing-preview
+          path: build/listing/metadata
+          if-no-files-found: error
+          retention-days: 7

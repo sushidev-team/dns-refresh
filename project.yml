@@ -1,0 +1,83 @@
+name: DNSRefresh
+options:
+  developmentLanguage: de
+  deploymentTarget:
+    macOS: '14.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    GENERATE_INFOPLIST_FILE: YES
+    CODE_SIGN_IDENTITY: '-'
+    CODE_SIGN_STYLE: Manual
+    MARKETING_VERSION: '1.1.1'
+    CURRENT_PROJECT_VERSION: '3'
+targets:
+  DNSRefresh:
+    platform: macOS
+    type: application
+    productName: DNS Refresh
+    sources: [App, Shared]
+    settings:
+      base:
+        PRODUCT_NAME: DNS Refresh
+        PRODUCT_BUNDLE_IDENTIFIER: dev.sushi.dns
+        INFOPLIST_KEY_CFBundleDisplayName: DNS Refresh
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_APP_SANDBOX: NO
+      configs:
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+  DNSRefreshTests:
+    platform: macOS
+    type: bundle.unit-test
+    sources:
+      - Tests
+      - Shared
+      - App/DNSCache.swift
+      - App/DNSLookup.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.sushi.dns.tests
+  DNSStore:
+    platform: macOS
+    type: application
+    productName: DNS Refresh
+    sources: [Store, Shared, App/Assets.xcassets]
+    settings:
+      base:
+        PRODUCT_NAME: DNS Refresh
+        PRODUCT_BUNDLE_IDENTIFIER: dev.sushi.dns
+        INFOPLIST_KEY_CFBundleDisplayName: DNS Refresh
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        CODE_SIGN_ENTITLEMENTS: Store/Store.entitlements
+        INFOPLIST_FILE: Store-Info.plist
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_OUTGOING_NETWORK_CONNECTIONS: YES
+        CONFIGURATION_BUILD_DIR: "$(BUILD_DIR)/$(CONFIGURATION)/Store"
+      configs:
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+  DNSStoreTests:
+    platform: macOS
+    type: bundle.unit-test
+    sources: [StoreTests, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.sushi.dns.storetests
+schemes:
+  DNSStore:
+    build:
+      targets:
+        DNSStore: all
+    test:
+      targets: [DNSStoreTests]
+  DNSRefresh:
+    build:
+      targets:
+        DNSRefresh: all
+    test:
+      targets: [DNSRefreshTests]

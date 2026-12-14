@@ -1,0 +1,696 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		087623026CD451FD40046D28 /* LookupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABADF1667828415F5F057347 /* LookupView.swift */; };
+		143AC0942FEA6D647741B7E2 /* StoreApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D5D3D9AA35D925BBC27FFE /* StoreApp.swift */; };
+		1CA0A919603D23990D35DDA0 /* DNSLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C627C39830F64BFDF9FEF05 /* DNSLookup.swift */; };
+		2DAD6FBBCDCF8527D2057D86 /* DNSCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = E920D300A2A2655D462DD821 /* DNSCache.swift */; };
+		2E36295AECFD8C7469DA9AD0 /* Query.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4CA2B9D9FCB516B61575731 /* Query.swift */; };
+		335A16D0A18553543CDB72A7 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F8EF16D4263153BB7A9B5361 /* Localizable.xcstrings */; };
+		3BD06E87E8E87E0787B68083 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73603B0B88121220705543A1 /* Dashboard.swift */; };
+		53C7A76242518801AF0ED935 /* Query.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4CA2B9D9FCB516B61575731 /* Query.swift */; };
+		54E4B6DC25EE6D25346696CD /* DNSRefreshApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97DD148A7E4A6BB6F6909FB2 /* DNSRefreshApp.swift */; };
+		5742196191EC08E16DD5EE09 /* Resolve.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000870218422DE27A13F36F /* Resolve.swift */; };
+		58763F7519456C2223D6A208 /* Resolve.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000870218422DE27A13F36F /* Resolve.swift */; };
+		67151036443195336E9FC281 /* DNSCacheTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7398E4B8F9228DC68027249 /* DNSCacheTests.swift */; };
+		6F03D06B37F4FEB9A07F9F97 /* DNSLookupTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E1CE499ECB2BE665945516 /* DNSLookupTests.swift */; };
+		82C8AD1A03DDA4E4DFDCBD1F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A3A787A90496E24BAC331555 /* Assets.xcassets */; };
+		9EAB0AE26153127F08114432 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A3A787A90496E24BAC331555 /* Assets.xcassets */; };
+		C4ABA7C19BF05545842EFAED /* Resolve.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000870218422DE27A13F36F /* Resolve.swift */; };
+		C781BD4A590C44B1DB78684D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 095464E95043582A0FA73E24 /* PrivacyInfo.xcprivacy */; };
+		C96E698186E1F9E35F63CD3D /* Query.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4CA2B9D9FCB516B61575731 /* Query.swift */; };
+		D1D881D0D761759F59EE8276 /* Query.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4CA2B9D9FCB516B61575731 /* Query.swift */; };
+		D43C3A3A261AE8FAFA49ACA9 /* DNSLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C627C39830F64BFDF9FEF05 /* DNSLookup.swift */; };
+		EC0CAB1933A8EFB46D848441 /* DNSCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = E920D300A2A2655D462DD821 /* DNSCache.swift */; };
+		ECD10A9991E72A8E321C908A /* StoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0E2DAA9D94AC10B97901F9 /* StoreTests.swift */; };
+		FB2BAFFD673BEBCEF7D4D78D /* Resolve.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000870218422DE27A13F36F /* Resolve.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06D5D3D9AA35D925BBC27FFE /* StoreApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreApp.swift; sourceTree = "<group>"; };
+		095464E95043582A0FA73E24 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		18DC46CAD3845BADDEA95E67 /* Store.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Store.entitlements; sourceTree = "<group>"; };
+		404E9714AEFF26B5959B4413 /* DNS Refresh.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "DNS Refresh.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		63667935733832D1D2E1F74B /* DNSRefreshTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DNSRefreshTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		72917EDCC66F77470A203939 /* DNSStoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DNSStoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		73603B0B88121220705543A1 /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		87E1CE499ECB2BE665945516 /* DNSLookupTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSLookupTests.swift; sourceTree = "<group>"; };
+		97DD148A7E4A6BB6F6909FB2 /* DNSRefreshApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSRefreshApp.swift; sourceTree = "<group>"; };
+		993D3932177C57CD7892FC2A /* DNS Refresh.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "DNS Refresh.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C627C39830F64BFDF9FEF05 /* DNSLookup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSLookup.swift; sourceTree = "<group>"; };
+		A3A787A90496E24BAC331555 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ABADF1667828415F5F057347 /* LookupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LookupView.swift; sourceTree = "<group>"; };
+		D4CA2B9D9FCB516B61575731 /* Query.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Query.swift; sourceTree = "<group>"; };
+		E920D300A2A2655D462DD821 /* DNSCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSCache.swift; sourceTree = "<group>"; };
+		F000870218422DE27A13F36F /* Resolve.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Resolve.swift; sourceTree = "<group>"; };
+		F7398E4B8F9228DC68027249 /* DNSCacheTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSCacheTests.swift; sourceTree = "<group>"; };
+		F8EF16D4263153BB7A9B5361 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		FD0E2DAA9D94AC10B97901F9 /* StoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0CBC9C4ED979A537A850EF09 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				993D3932177C57CD7892FC2A /* DNS Refresh.app */,
+				404E9714AEFF26B5959B4413 /* DNS Refresh.app */,
+				63667935733832D1D2E1F74B /* DNSRefreshTests.xctest */,
+				72917EDCC66F77470A203939 /* DNSStoreTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1B32DAD7FE6B2DF1EA6A7D9C = {
+			isa = PBXGroup;
+			children = (
+				C8427A9174D67460598EF3D9 /* App */,
+				582BE584B7DB6ABC174E5250 /* Shared */,
+				5F469D3D1E30475D2D252F4A /* Store */,
+				AB44E008FA03478BCB2FFDC0 /* StoreTests */,
+				591FCA88CCE3168707EF2F79 /* Tests */,
+				0CBC9C4ED979A537A850EF09 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		582BE584B7DB6ABC174E5250 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				D4CA2B9D9FCB516B61575731 /* Query.swift */,
+				F000870218422DE27A13F36F /* Resolve.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		591FCA88CCE3168707EF2F79 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				F7398E4B8F9228DC68027249 /* DNSCacheTests.swift */,
+				87E1CE499ECB2BE665945516 /* DNSLookupTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		5F469D3D1E30475D2D252F4A /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				73603B0B88121220705543A1 /* Dashboard.swift */,
+				F8EF16D4263153BB7A9B5361 /* Localizable.xcstrings */,
+				095464E95043582A0FA73E24 /* PrivacyInfo.xcprivacy */,
+				18DC46CAD3845BADDEA95E67 /* Store.entitlements */,
+				06D5D3D9AA35D925BBC27FFE /* StoreApp.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		AB44E008FA03478BCB2FFDC0 /* StoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				FD0E2DAA9D94AC10B97901F9 /* StoreTests.swift */,
+			);
+			path = StoreTests;
+			sourceTree = "<group>";
+		};
+		C8427A9174D67460598EF3D9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A3A787A90496E24BAC331555 /* Assets.xcassets */,
+				E920D300A2A2655D462DD821 /* DNSCache.swift */,
+				9C627C39830F64BFDF9FEF05 /* DNSLookup.swift */,
+				97DD148A7E4A6BB6F6909FB2 /* DNSRefreshApp.swift */,
+				ABADF1667828415F5F057347 /* LookupView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		03B167E624348DA8498D288D /* DNSStore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC678D67476FA18F65364DCE /* Build configuration list for PBXNativeTarget "DNSStore" */;
+			buildPhases = (
+				759717B8191354BCB2378E53 /* Sources */,
+				299E9DA949ADB97EF41700A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DNSStore;
+			packageProductDependencies = (
+			);
+			productName = DNSStore;
+			productReference = 404E9714AEFF26B5959B4413 /* DNS Refresh.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23AB617BC5740190A57DF7DB /* DNSStoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE854E9044878180151A8228 /* Build configuration list for PBXNativeTarget "DNSStoreTests" */;
+			buildPhases = (
+				C2D0C1CC2788995DFAA20459 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DNSStoreTests;
+			packageProductDependencies = (
+			);
+			productName = DNSStoreTests;
+			productReference = 72917EDCC66F77470A203939 /* DNSStoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2CB2E4607679783549A0E556 /* DNSRefreshTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05DB65F1839B8A688830570F /* Build configuration list for PBXNativeTarget "DNSRefreshTests" */;
+			buildPhases = (
+				5E831B2ABE357DB43646123D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DNSRefreshTests;
+			packageProductDependencies = (
+			);
+			productName = DNSRefreshTests;
+			productReference = 63667935733832D1D2E1F74B /* DNSRefreshTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AE581DED4EF2CCFD42A73616 /* DNSRefresh */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C06B47AF6CDC8A67AD76249 /* Build configuration list for PBXNativeTarget "DNSRefresh" */;
+			buildPhases = (
+				D9436FBFA8B4E6C2E48D2071 /* Sources */,
+				82EB2860DD87C968699FE81D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DNSRefresh;
+			packageProductDependencies = (
+			);
+			productName = DNSRefresh;
+			productReference = 993D3932177C57CD7892FC2A /* DNS Refresh.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5DE2AD6155685CFD9A99AA82 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					03B167E624348DA8498D288D = {
+						ProvisioningStyle = Manual;
+					};
+					23AB617BC5740190A57DF7DB = {
+						ProvisioningStyle = Manual;
+					};
+					2CB2E4607679783549A0E556 = {
+						ProvisioningStyle = Manual;
+					};
+					AE581DED4EF2CCFD42A73616 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 7779A44AB7A1B6D20CF8D099 /* Build configuration list for PBXProject "DNSRefresh" */;
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				az,
+				be,
+				bg,
+				bs,
+				ca,
+				cnr,
+				cs,
+				cy,
+				da,
+				de,
+				el,
+				en,
+				es,
+				et,
+				eu,
+				fi,
+				fo,
+				fr,
+				ga,
+				gd,
+				gl,
+				hr,
+				hu,
+				hy,
+				is,
+				it,
+				ka,
+				kk,
+				la,
+				lb,
+				lt,
+				lv,
+				mk,
+				mt,
+				nb,
+				nl,
+				nn,
+				pl,
+				pt,
+				rm,
+				ro,
+				ru,
+				sk,
+				sl,
+				sq,
+				sr,
+				"sr-Latn",
+				sv,
+				tr,
+				uk,
+			);
+			mainGroup = 1B32DAD7FE6B2DF1EA6A7D9C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0CBC9C4ED979A537A850EF09 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AE581DED4EF2CCFD42A73616 /* DNSRefresh */,
+				2CB2E4607679783549A0E556 /* DNSRefreshTests */,
+				03B167E624348DA8498D288D /* DNSStore */,
+				23AB617BC5740190A57DF7DB /* DNSStoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		299E9DA949ADB97EF41700A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EAB0AE26153127F08114432 /* Assets.xcassets in Resources */,
+				335A16D0A18553543CDB72A7 /* Localizable.xcstrings in Resources */,
+				C781BD4A590C44B1DB78684D /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82EB2860DD87C968699FE81D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82C8AD1A03DDA4E4DFDCBD1F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5E831B2ABE357DB43646123D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC0CAB1933A8EFB46D848441 /* DNSCache.swift in Sources */,
+				67151036443195336E9FC281 /* DNSCacheTests.swift in Sources */,
+				1CA0A919603D23990D35DDA0 /* DNSLookup.swift in Sources */,
+				6F03D06B37F4FEB9A07F9F97 /* DNSLookupTests.swift in Sources */,
+				C96E698186E1F9E35F63CD3D /* Query.swift in Sources */,
+				FB2BAFFD673BEBCEF7D4D78D /* Resolve.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		759717B8191354BCB2378E53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BD06E87E8E87E0787B68083 /* Dashboard.swift in Sources */,
+				53C7A76242518801AF0ED935 /* Query.swift in Sources */,
+				5742196191EC08E16DD5EE09 /* Resolve.swift in Sources */,
+				143AC0942FEA6D647741B7E2 /* StoreApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2D0C1CC2788995DFAA20459 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1D881D0D761759F59EE8276 /* Query.swift in Sources */,
+				C4ABA7C19BF05545842EFAED /* Resolve.swift in Sources */,
+				ECD10A9991E72A8E321C908A /* StoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9436FBFA8B4E6C2E48D2071 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2DAD6FBBCDCF8527D2057D86 /* DNSCache.swift in Sources */,
+				D43C3A3A261AE8FAFA49ACA9 /* DNSLookup.swift in Sources */,
+				54E4B6DC25EE6D25346696CD /* DNSRefreshApp.swift in Sources */,
+				087623026CD451FD40046D28 /* LookupView.swift in Sources */,
+				2E36295AECFD8C7469DA9AD0 /* Query.swift in Sources */,
+				58763F7519456C2223D6A208 /* Resolve.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1326E8F1383AD2FE71201E0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		15FABD59AF917FE64FB8ECA1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Store/Store.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)/Store";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = "Store-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "DNS Refresh";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns;
+				PRODUCT_NAME = "DNS Refresh";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3591E6E749715A8628DFDA20 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "DNS Refresh";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns;
+				PRODUCT_NAME = "DNS Refresh";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		47D61AE93ED67EA030D9A695 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.1.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		586E65EEBB661F31EA74F95A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6FE105F23D1203689DE9DDD8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns.storetests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C262B8B76A86427065E6F4C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Store/Store.entitlements;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)/Store";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = "Store-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "DNS Refresh";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns;
+				PRODUCT_NAME = "DNS Refresh";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		CEEEE3B09D4E946ABA60A6C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "DNS Refresh";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns;
+				PRODUCT_NAME = "DNS Refresh";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D21C0E4D014A34D6240C62D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.1.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		DBC5A8BA0F071442E184A6EF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sushi.dns.storetests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05DB65F1839B8A688830570F /* Build configuration list for PBXNativeTarget "DNSRefreshTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				586E65EEBB661F31EA74F95A /* Debug */,
+				1326E8F1383AD2FE71201E0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1C06B47AF6CDC8A67AD76249 /* Build configuration list for PBXNativeTarget "DNSRefresh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEEEE3B09D4E946ABA60A6C0 /* Debug */,
+				3591E6E749715A8628DFDA20 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7779A44AB7A1B6D20CF8D099 /* Build configuration list for PBXProject "DNSRefresh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47D61AE93ED67EA030D9A695 /* Debug */,
+				D21C0E4D014A34D6240C62D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CC678D67476FA18F65364DCE /* Build configuration list for PBXNativeTarget "DNSStore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15FABD59AF917FE64FB8ECA1 /* Debug */,
+				C262B8B76A86427065E6F4C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DE854E9044878180151A8228 /* Build configuration list for PBXNativeTarget "DNSStoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6FE105F23D1203689DE9DDD8 /* Debug */,
+				DBC5A8BA0F071442E184A6EF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5DE2AD6155685CFD9A99AA82 /* Project object */;
+}

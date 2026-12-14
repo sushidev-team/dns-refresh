@@ -1,0 +1,7 @@
+DNS Refresh is a sandboxed DNS lookup utility for macOS. No account or elevated privileges are required. The app does not change network settings or clear the system cache.
+
+1. With an internet connection, enter example.org, select A and press Return. The app uses the system resolver.
+2. Enable comparison with Cloudflare and Google and run the query again. The two additional responses use DNS over HTTPS. Different addresses and TTLs are normal.
+3. With comparison enabled, select NS, run the query and copy the report. Try the Privacy button for details on sent data.
+
+The marketing screenshots use documentation-only addresses and synthetic example.org records to illustrate the interface. Live answers can differ.
