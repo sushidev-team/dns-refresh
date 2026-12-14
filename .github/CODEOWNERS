@@ -1,0 +1,9 @@
+# Changes to automation, signing, build inputs and privileged operations need owner review.
+/.github/                @leganz
+/scripts/                @leganz
+/fastlane/               @leganz
+/Gemfile*                @leganz
+/project.yml             @leganz
+/DNSRefresh.xcodeproj/   @leganz
+/App/DNSCache.swift      @leganz
+/Store/Store.entitlements @leganz

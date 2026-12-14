@@ -19,3 +19,9 @@ gh attestation verify DNS-Refresh-macOS.zip --repo sushidev-team/dns-refresh --s
 ```
 
 The checksum checks file integrity. The attestation ties the ZIP to the project's release workflow. The local build script produces a development build for use on the machine that compiled it.
+
+## Contributing safely
+
+Use a fork and open a pull request against `main`. Keep credentials and signing files outside the checkout. The CI jobs do not need Apple credentials. The release workflows reference secret names only. Put signing material in the appropriate protected GitHub environment.
+
+The credential check rejects tracked key and configuration files and runs a checksum-pinned Gitleaks scan across the fetched history. The scanner redacts findings. A passing scan cannot prove that every possible secret is absent. If you accidentally publish a credential, revoke or rotate it immediately and report it privately. Removing the file in a later commit leaves the original in Git history.

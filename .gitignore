@@ -28,3 +28,9 @@ __pycache__/
 *.xcresult
 *.notary
 AuthKey_*
+.netrc
+.npmrc
+id_rsa
+id_ed25519
+credentials.json
+service-account*.json
